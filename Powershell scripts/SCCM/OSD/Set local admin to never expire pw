@@ -1,0 +1,1 @@
+powershell -Command "Set-LocalUser -Name 'NAME' -PasswordNeverExpires $true"

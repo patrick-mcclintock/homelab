@@ -1,0 +1,1 @@
+net.exe user /add "USERNAME" "PASSWORD" /fullname:"NAME" /comment:"IT Services Local Admin Account"
